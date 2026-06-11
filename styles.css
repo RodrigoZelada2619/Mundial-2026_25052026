@@ -1,0 +1,106 @@
+/* CSS Document */
+body{
+    background:#0b1f3a;
+font-family:Arial;
+margin:0;
+padding:0;
+}
+
+header{
+
+background:#c8102e;
+color:white;
+text-align:center;
+padding:30px;
+
+}
+nav{
+
+background:#09162b;
+padding:15px;
+
+}
+
+nav ul{
+
+list-style:none;
+display:flex;
+justify-content:center;
+margin:0;
+padding:0;
+
+}
+
+nav ul li{
+
+margin:0 20px;
+
+}
+
+nav ul li a{
+
+color:white;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+}
+
+.contenedor{
+
+display:flex;
+justify-content:center;
+margin-top:40px;
+
+}
+
+.caja{
+
+background:white;
+width:300px;
+padding:20px;
+border-radius:10px;
+text-align:center;
+background:white;
+width:300px;
+padding:20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0px 0px 10px gray;
+}
+
+.caja img{
+
+width:100%;
+border-radius:10px;
+
+}
+
+.caja h3{
+
+color:#c8102e;
+
+}
+
+button{
+button:hover{
+
+background:#7a0b1d;
+
+background:#c8102e;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+
+}
+
+footer{
+
+background:#09162b;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+
+}
